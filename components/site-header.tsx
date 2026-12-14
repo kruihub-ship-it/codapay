@@ -6,6 +6,7 @@ const NAV = [
   { href: '/#angka', label: 'Skala' },
   { href: '/#jangkauan', label: 'Jangkauan' },
   { href: '/market', label: 'Market' },
+  { href: '/tentang', label: 'Tentang' },
   { href: '/#mulai', label: 'Mulai' },
 ]
 

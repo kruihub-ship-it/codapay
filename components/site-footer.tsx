@@ -7,6 +7,7 @@ const LINKS = [
       { label: 'Keunggulan', href: '/#keunggulan' },
       { label: 'Jangkauan Global', href: '/#jangkauan' },
       { label: 'Market', href: '/market' },
+  { label: 'Tentang', href: '/tentang' },
       { label: 'Kemitraan', href: '/#mulai' },
     ],
   },
