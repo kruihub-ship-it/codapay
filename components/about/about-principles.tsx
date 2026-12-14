@@ -1,19 +1,26 @@
+import Image from 'next/image'
 import { Eye, Globe2, Timer, type LucideIcon } from 'lucide-react'
 import { Reveal } from '@/components/reveal'
 
-const PRINCIPLES: { icon: LucideIcon; title: string; body: string }[] = [
+const PRINCIPLES: { icon: LucideIcon; label: string; image: string; title: string; body: string }[] = [
   {
     icon: Globe2,
+    label: 'Lokal',
+    image: '/images/principle-local.png',
     title: 'Lokal di setiap tempat.',
     body: 'Kami tidak memaksa satu cara membayar untuk semua orang. Setiap market hadir dengan metode yang benar-benar dipakai penduduknya.',
   },
   {
     icon: Timer,
+    label: 'Kecepatan',
+    image: '/images/principle-speed.png',
     title: 'Kecepatan sebagai standar.',
     body: 'Settlement T+0 dalam USDT bukan fitur premium. Itu titik awal. Modal Anda tidak seharusnya tertahan.',
   },
   {
     icon: Eye,
+    label: 'Transparansi',
+    image: '/images/principle-transparent.png',
     title: 'Transparan sepenuhnya.',
     body: 'Biaya, limit, dan rekonsiliasi terbuka sejak hari pertama. Tidak ada biaya tersembunyi, tidak ada kejutan di akhir bulan.',
   },
@@ -40,12 +47,26 @@ export function AboutPrinciples() {
               as="li"
               key={p.title}
               delay={i * 110}
-              className="flex min-h-80 flex-col justify-between gap-10 rounded-3xl bg-graphite p-8 md:p-10"
+              className="relative flex min-h-[32rem] flex-col justify-between gap-10 overflow-hidden rounded-3xl bg-graphite p-8 md:p-10"
             >
-              <span className="flex size-11 items-center justify-center rounded-full bg-link/15 text-link">
-                <p.icon className="size-5" aria-hidden="true" />
-              </span>
-              <div className="flex flex-col gap-3">
+              <Image
+                src={p.image || '/placeholder.svg'}
+                alt=""
+                fill
+                sizes="(min-width: 768px) 330px, 100vw"
+                className="object-cover opacity-80"
+              />
+              <div
+                className="absolute inset-0 bg-gradient-to-t from-graphite via-graphite/70 to-graphite/10"
+                aria-hidden="true"
+              />
+              <p className="relative flex items-center gap-2 text-sm font-semibold text-silver">
+                <span className="flex size-8 items-center justify-center rounded-full bg-foreground/10 text-foreground backdrop-blur">
+                  <p.icon className="size-4" aria-hidden="true" />
+                </span>
+                {p.label}
+              </p>
+              <div className="relative flex flex-col gap-3">
                 <h3 className="font-display text-2xl font-semibold tracking-[-0.025em] text-balance">
                   {p.title}
                 </h3>
