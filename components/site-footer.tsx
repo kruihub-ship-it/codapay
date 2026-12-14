@@ -4,17 +4,18 @@ const LINKS = [
   {
     heading: 'Perusahaan',
     items: [
-      { label: 'Keunggulan', href: '#keunggulan' },
-      { label: 'Jangkauan Global', href: '#jangkauan' },
-      { label: 'Kemitraan', href: '#mulai' },
+      { label: 'Keunggulan', href: '/#keunggulan' },
+      { label: 'Jangkauan Global', href: '/#jangkauan' },
+      { label: 'Market', href: '/market' },
+      { label: 'Kemitraan', href: '/#mulai' },
     ],
   },
   {
     heading: 'Merchant',
     items: [
       { label: 'Portal Merchant', href: 'https://codanet.co', external: true },
-      { label: 'Integrasi Indonesia', href: '#mulai' },
-      { label: 'Ekspansi Internasional', href: '#mulai' },
+      { label: 'Integrasi Indonesia', href: '/#mulai' },
+      { label: 'Ekspansi Internasional', href: '/#mulai' },
     ],
   },
 ]

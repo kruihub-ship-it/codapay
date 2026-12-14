@@ -2,10 +2,11 @@ import Image from 'next/image'
 import Link from 'next/link'
 
 const NAV = [
-  { href: '#keunggulan', label: 'Keunggulan' },
-  { href: '#angka', label: 'Skala' },
-  { href: '#jangkauan', label: 'Jangkauan' },
-  { href: '#mulai', label: 'Mulai' },
+  { href: '/#keunggulan', label: 'Keunggulan' },
+  { href: '/#angka', label: 'Skala' },
+  { href: '/#jangkauan', label: 'Jangkauan' },
+  { href: '/market', label: 'Market' },
+  { href: '/#mulai', label: 'Mulai' },
 ]
 
 export function SiteHeader() {
@@ -24,13 +25,13 @@ export function SiteHeader() {
         </Link>
         <nav aria-label="Navigasi utama" className="hidden items-center gap-10 md:flex">
           {NAV.map((item) => (
-            <a
+            <Link
               key={item.href}
               href={item.href}
               className="text-xs text-foreground/80 transition-colors hover:text-foreground"
             >
               {item.label}
-            </a>
+            </Link>
           ))}
         </nav>
         <a

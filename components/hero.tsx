@@ -1,10 +1,9 @@
-import Image from 'next/image'
 import { ChevronRight } from 'lucide-react'
 
 export function Hero() {
   return (
     <section className="relative overflow-hidden pt-12" aria-labelledby="hero-title">
-      <div className="mx-auto flex max-w-5xl flex-col items-center gap-6 px-6 pt-24 text-center md:pt-32">
+      <div className="mx-auto flex max-w-5xl flex-col items-center gap-6 px-6 pt-24 pb-24 text-center md:pt-32 md:pb-32">
         <p
           className="animate-rise text-base font-semibold text-silver md:text-lg"
           style={{ animationDelay: '0ms' }}
@@ -43,26 +42,6 @@ export function Hero() {
             Lihat jangkauan global
             <ChevronRight className="size-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
           </a>
-        </div>
-      </div>
-
-      <div
-        className="animate-rise relative mx-auto mt-16 w-full max-w-6xl px-6 md:mt-20"
-        style={{ animationDelay: '520ms' }}
-      >
-        <div className="relative aspect-[4/5] w-full overflow-hidden sm:aspect-[16/10]">
-          <Image
-            src="/images/hero-portal.png"
-            alt="Pintu krom perak yang terbuka dengan cahaya putih memancar dari baliknya"
-            fill
-            priority
-            sizes="(min-width: 1152px) 1104px, 100vw"
-            className="mask-soft object-cover object-center sm:object-contain"
-          />
-          <div
-            className="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-background to-transparent"
-            aria-hidden="true"
-          />
         </div>
       </div>
     </section>
